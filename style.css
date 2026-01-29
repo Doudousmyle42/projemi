@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f2f2f2;
+}
+
+#product-container {
+  display: grid;
+  grid-template-columns: 2fr 3fr 2fr;
+  gap: 30px;
+  padding: 30px;
+  background: #fff;
+  max-width: 1400px;
+  margin: 100px auto;
+}
+
+/* GALERIE */
+#gallery-section {
+  display: flex;
+  gap: 15px;
+}
+
+#thumbnail-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumb {
+  width: 60px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.thumb.active {
+  border-color: #007185;
+}
+
+#main-image-box {
+  display: flex;
+  align-items: center;
+}
+
+#main-image {
+  width: 350px;
+}
+
+/* DETAILS */
+#details-section h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#rating {
+  color: #f0a500;
+}
+
+#price {
+  font-size: 26px;
+  color: #b12704;
+  margin: 15px 0;
+}
+
+.badge {
+  background: #3cb043;
+  color: white;
+  padding: 4px 6px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.option-block {
+  margin-top: 25px;
+}
+
+.color-options {
+  display: flex;
+  gap: 10px;
+}
+
+.color-card {
+  border: 2px solid #ccc;
+  padding: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.color-card.active {
+  border-color: #007185;
+}
+
+.color-card img {
+  width: 70px;
+}
+
+.size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.size {
+  border: 1px solid #aaa;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.size.active {
+  border-color: #007185;
+  background: #e7f3f8;
+}
+
+/* ACHAT */
+#buy-section {
+  border-left: 1px solid #ddd;
+  padding-left: 20px;
+}
+
+#stock {
+  color: #b12704;
+}
+
+#add-cart {
+  background: #ffd814;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#buy-now {
+  background: #ffa41c;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#seller-info {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* ============================= */
+/*  BLOC : TRAVAIL À FAIRE       */
+/* ============================= */
+
+#work-instructions {
+  margin: 40px auto;
+  padding: 25px 30px;
+  max-width: 1000px;
+  background-color: #f9f9f9;
+  border-left: 6px solid #007185;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+/* TITRES */
+#work-instructions h2 {
+  margin-top: 0;
+  color: #111;
+  font-size: 22px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+#work-instructions h3 {
+  margin-top: 25px;
+  color: #222;
+  font-size: 18px;
+}
+
+/* PARAGRAPHES */
+#work-instructions p {
+  color: #333;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* LISTES */
+#work-instructions ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+#work-instructions ul li {
+  margin-bottom: 6px;
+  color: #444;
+}
+
+/* LISTES IMBRIQUÉES */
+#work-instructions ul ul {
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+/* CODE INLINE */
+#work-instructions code {
+  background-color: #eee;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 14px;
+  color: #b12704;
+}
+
+/* EXEMPLE (PRE) */
+#work-instructions pre {
+  background-color: #111;
+  color: #00ff90;
+  padding: 15px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* LIGNES DE SÉPARATION */
+#work-instructions hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 25px 0;
+}
+
+/* MISE EN AVANT */
+#work-instructions strong {
+  color: #000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  #work-instructions {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  #work-instructions h2 {
+    font-size: 20px;
+  }
+
+  #work-instructions h3 {
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+

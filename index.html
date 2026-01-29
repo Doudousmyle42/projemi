@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Détails Produit - E-commerce</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="product-container">
+      <!-- GALERIE PRODUIT -->
+      <section id="gallery-section">
+        <!-- MINIATURES GAUCHE -->
+        <div id="thumbnail-column">
+          <img
+            id="thumb-blanc-front"
+            class="thumb active"
+            src="#"
+            alt="image front blanc"
+          />
+          <img
+            id="thumb-blanc-back"
+            class="thumb active"
+            src="#"
+            alt="image back blanc"
+          />
+          <img
+            id="thumb-bleu-front"
+            class="thumb active"
+            src="#"
+            alt="image front bleu"
+          />
+          <img
+            id="thumb-bleu-back"
+            class="thumb active"
+            src="#"
+            alt="image back bleu"
+          />
+        </div>
+
+        <!-- IMAGE PRINCIPALE -->
+        <div id="main-image-box">
+          <!-- Noir -->
+          <img id="main-image" src="#" alt="image front blanc par default" />
+        </div>
+      </section>
+
+      <!-- DETAILS PRODUIT -->
+      <section id="details-section">
+        <h1 id="product-title">BOSS - Polo manches courtes 100% coton</h1>
+
+        <div id="rating">
+          ⭐⭐⭐⭐☆ <span id="review-count">(86 avis)</span>
+        </div>
+
+        <p id="price">Prix selectionner</p>
+
+        <p id="delivery-info">
+          Retours <strong>GRATUITS</strong> • Livraison rapide
+        </p>
+
+        <p id="promo">
+          <span class="badge">Économies</span> -15% sur votre liste de naissance
+        </p>
+
+        <!-- COULEURS -->
+        <div class="option-block">
+          <h3>
+            Couleur : <span id="selected-color">Couleur selectionner</span>
+          </h3>
+          <div class="color-options">
+            <div class="color-card active">
+              <img src="images/front-blanc.jpg" /> <br />
+              <hr />
+              <span id="price-blanc">3000F</span>
+            </div>
+            <div class="color-card">
+              <img src="images/front-bleu.jpg" /><br />
+              <hr />
+              <span id="price-blue">3500F</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAILLES -->
+        <div class="option-block">
+          <h3>Taille : <span id="selected-size">taille choisi</span></h3>
+          <div class="size-options">
+            <span id="size_xs" class="size">XS</span>
+            <span id="size_s" class="size">S</span>
+            <span id="size_m" class="size">M</span>
+            <span id="size_l" class="size">L</span>
+            <span id="size_xl" class="size">XL</span>
+            <span id="size_xxl" class="size">2XL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHAT -->
+      <section id="buy-section">
+        <p id="stock">
+          Il ne reste plus que <strong>4 exemplaires</strong> en stock.
+        </p>
+
+        <button id="add-cart">Ajouter au panier</button>
+        <button id="buy-now">Acheter cet article</button>
+
+        <div id="seller-info">
+          <p><strong>Vendeur :</strong> CS-SHOP</p>
+          <p><strong>Paiement :</strong> Transaction sécurisée</p>
+          <p><strong>Retours :</strong> 30 jours</p>
+        </div>
+      </section>
+    </div>
+    
+    <!-- ================= TRAVAIL À FAIRE ================= -->
+    <section id="work-instructions">
+      <h2>Travail à faire</h2>
+
+      <p>
+        Vous devez réaliser, en <strong>JavaScript</strong>, une simulation
+        interactive de la page
+        <strong>Détails d'un produit e-commerce</strong> à partir du code HTML
+        fourni.
+      </p>
+
+      <p>
+        <strong>Le HTML et le CSS sont déjà fournis.</strong><br />
+        Votre travail porte uniquement sur le <strong>JavaScript</strong>.
+      </p>
+
+      <hr />
+
+      <h3>1. Chargement dynamique des images</h3>
+      <ul>
+        <li>
+          Les images des miniatures ne doivent pas être écrites dans le HTML.
+        </li>
+        <li>
+          Les 4 images suivantes doivent être chargées depuis JavaScript :
+        </li>
+        <ul>
+          <li>thumb-blanc-front.jpg</li>
+          <li>thumb-blanc-back.jpg</li>
+          <li>thumb-bleu-front.jpg</li>
+          <li>thumb-bleu-back.jpg</li>
+        </ul>
+        <li>Les images sont stockées dans le dossier <code>images/</code>.</li>
+      </ul>
+
+      <h3>2. Survol des miniatures</h3>
+      <ul>
+        <li>
+          Lorsqu'on survole une miniature (hover), l'image correspondante doit
+          s'afficher dans la zone principale du produit.
+        </li>
+        <li>
+          Exemple :
+          <ul>
+            <li>
+              Survol de <code>thumb-blanc-front</code> → afficher
+              <code>front-blanc.jpg</code>
+            </li>
+            <li>
+              Survol de <code>thumb-bleu-back</code> → afficher
+              <code>back-bleu.jpg</code>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>3. Sélection de la couleur (clic)</h3>
+      <ul>
+        <li>Lorsqu'on clique sur l'image du produit blanc :</li>
+        <ul>
+          <li>Le prix devient <strong>3000 FCFA</strong></li>
+          <li>La couleur sélectionnée devient <strong>Blanc</strong></li>
+        </ul>
+        <li>Lorsqu'on clique sur l'image du produit bleu :</li>
+        <ul>
+          <li>Le prix devient <strong>3500 FCFA</strong></li>
+          <li>La couleur sélectionnée devient <strong>Bleu</strong></li>
+        </ul>
+        <li>Les informations doivent être mises à jour dynamiquement dans :</li>
+        <ul>
+          <li><code>#price</code></li>
+          <li><code>#selected-color</code></li>
+        </ul>
+      </ul>
+
+      <h3>4. Sélection de la taille (double-clic)</h3>
+      <ul>
+        <li>Lorsqu'on double-clique sur une taille (XS, S, M, L, XL, 2XL) :</li>
+        <ul>
+          <li>
+            La taille choisie doit s'afficher dans <code>#selected-size</code>
+          </li>
+        </ul>
+      </ul>
+
+      <h3>5. Ajouter au panier</h3>
+      <ul>
+        <li>
+          Lorsqu'on clique sur le bouton <strong>Ajouter au panier</strong> :
+        </li>
+        <ul>
+          <li>Afficher une boîte <code>alert()</code> contenant :</li>
+          <ul>
+            <li>Le nom du produit</li>
+            <li>La couleur sélectionnée</li>
+            <li>La taille choisie</li>
+            <li>Le prix sélectionné</li>
+          </ul>
+        </ul>
+      </ul>
+
+      <p><strong>Exemple d'affichage attendu :</strong></p>
+
+      <pre>
+Produit : BOSS - Polo manches courtes 100% coton
+Couleur : Blanc
+Taille : M
+Prix : 3000 FCFA
+  </pre
+      >
+    </section>
+    <!-- ================= FIN DU TRAVAIL À FAIRE ================= -->
+    <script src="script.js"></script>
+  </body>
+</html>
